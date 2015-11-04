@@ -1,0 +1,1 @@
+Idea behind this repo is to create a sample rest application which has mongo db as a database and spring RestControllers 
